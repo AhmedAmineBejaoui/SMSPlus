@@ -1,3 +1,30 @@
+<!-- portfolio-language-guide -->
+# SMSPlus
+
+**English** · [Deutsch](#deutsch) · [Français](#français)
+
+Validated CDR ingestion and auditing with Laravel and Oracle. · PHP
+
+<details>
+<summary>Deutsch</summary>
+
+## Deutsch
+
+Validierte CDR-Verarbeitung und Protokollierung mit Laravel und Oracle. · PHP
+
+</details>
+
+<details>
+<summary>Français</summary>
+
+## Français
+
+Ingestion et audit de CDR avec Laravel et Oracle. · PHP
+
+</details>
+
+---
+
 # SMSPlus API
 
 Projet Laravel 12 **100 % CLI** connecte a Oracle XE 21 avec Docker Sail.
